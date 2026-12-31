@@ -19,6 +19,8 @@ Install the APK on Android 9 or later with 64-bit ARM support. Bring your own un
 | 30, extracted | nk.bin | `81951eaf10feb868e2f2818aea64d15f0b2b6484458454c2655efd0668c13a11` |
 | HD, version 4.5 (114) | PavoBaseline.cab | `f674a79af0db514aa934e4a630ee385f0445f9fab33bfe632da328fe55fd1702` |
 
+The [Zune Update firmware catalog](https://www.zuneupdate.com/firmware/v4_5/zuneprod.xml) lists the [Keel package](https://www.zuneupdate.com/firmware/v4_5/KeelBaseline.cab) and the [Pavo package](https://www.zuneupdate.com/firmware/v4_5/PavoBaseline.cab). Only use firmware you have permission to run.
+
 1. Tap Import and select the file in Android's document picker. If Downloads looks empty, browse from the internal storage entry.
 2. Wait for the firmware to start. The first HD boot can take a minute or more. If the screen sleeps, press Home and swipe up from the bottom of the player.
 3. Use the on-screen pad on the 30 or touch the HD directly. Players closes the current emulator and returns to the model picker. Each model keeps its own disk.
@@ -29,7 +31,7 @@ The app has no network permission. Virtual disks are sparse files in private app
 
 This is an OS emulator with empty libraries. There is no media manager, USB sync, web access or radio stream service. The audio path is wired to Android AudioTrack. Music playback, games, physical controller mappings and long-term stability have not been validated. Only single-touch input is implemented.
 
-On the Pocket Duo (Android 16), both original firmware images booted, accepted input, opened Settings and showed their version screens. Tests included short presses, held buttons, swiping to unlock, reopening players, Android background/foreground and an in-place APK update. The document picker rejected an invalid CAB on a second Android 12L handheld.
+On the Pocket Duo (Android 16), both original firmware images booted, accepted input, opened Settings and showed their version screens. Tests included short presses, held buttons, swiping to unlock, reopening players, Android background/foreground and an in-place APK update. A second handheld (Unisoc T618, Android 12L) rejected an invalid CAB, imported both matching files, booted to the 30 menu and unlocked to the HD menu. Allow extra time on slower devices.
 
 ## Build
 
