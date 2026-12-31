@@ -1,0 +1,9 @@
+out/
+*.cab
+*.bin
+*.img
+*.jks
+*.apk
+*.idsig
+*.log
+native-work/
